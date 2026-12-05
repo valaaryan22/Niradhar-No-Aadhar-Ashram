@@ -14,7 +14,7 @@ export default async function ProgramsPage() {
   return (
     <>
       <Navbar settings={settings} />
-      <main className="w-full pt-20 bg-surface flex-1">
+      <main className="w-full pt-16 sm:pt-20 bg-surface flex-1">
         <ProgramsClient programs={programs} settings={settings} />
       </main>
       <Footer settings={settings} />

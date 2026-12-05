@@ -11,7 +11,7 @@ export default async function TermsPage() {
   return (
     <>
       <Navbar settings={settings} />
-      <main className="w-full pt-20 bg-surface flex-1">
+      <main className="w-full pt-16 sm:pt-20 bg-surface flex-1">
         <LegalPageView
           settings={settings}
           doc={settings.termsContent}

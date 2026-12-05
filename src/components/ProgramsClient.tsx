@@ -169,9 +169,9 @@ export function ProgramsClient({
         </div>
       </section>
 
-      <section className="w-full pb-20">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <div className="relative bg-primary-container text-on-primary rounded-xl p-10 lg:p-14 shadow-xl overflow-hidden">
+      <section className="w-full pb-16 sm:pb-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+          <div className="relative bg-primary-container text-on-primary rounded-xl p-6 sm:p-10 lg:p-14 shadow-xl overflow-hidden">
             <div className="absolute -right-16 -top-16 w-72 h-72 rounded-full bg-on-primary-container/10 blur-2xl pointer-events-none" />
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center relative z-10">
               <div className="lg:col-span-7 flex flex-col gap-space-md">

@@ -21,7 +21,7 @@ export default async function DonatePage({
   return (
     <>
       <Navbar settings={settings} />
-      <main className="w-full pt-20 bg-surface flex-1">
+      <main className="w-full pt-16 sm:pt-20 bg-surface flex-1">
         <DonateClient
           settings={settings}
           initialAmount={initialAmount}

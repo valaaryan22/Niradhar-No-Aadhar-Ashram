@@ -119,9 +119,9 @@ export function QuickDonateBox({
   };
 
   return (
-    <section className="w-full py-24 bg-surface">
-      <div className="max-w-5xl mx-auto px-6 lg:px-12">
-        <div className="rounded-xl bg-surface-container-lowest p-8 lg:p-12 shadow-xl relative overflow-hidden">
+    <section className="w-full py-16 sm:py-24 bg-surface">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-12">
+        <div className="rounded-xl bg-surface-container-lowest p-5 sm:p-8 lg:p-12 shadow-xl relative overflow-hidden">
           <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-primary via-secondary-container to-primary"></div>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
             <div className="lg:col-span-7 flex flex-col gap-space-md">
@@ -141,7 +141,7 @@ export function QuickDonateBox({
               </p>
             </div>
             <div className="lg:col-span-5 flex flex-col gap-space-md">
-              <div className="grid grid-cols-3 gap-space-sm">
+              <div className="grid grid-cols-3 gap-2 sm:gap-space-sm">
                 {tiers.map((tier, idx) => {
                   const isActive = idx === selectedIndex;
                   return (
@@ -149,7 +149,7 @@ export function QuickDonateBox({
                       key={`${tier.amount}-${idx}`}
                       type="button"
                       onClick={() => setSelectedIndex(idx)}
-                      className={`py-3 px-4 rounded-full font-label-lg text-label-lg transition-all cursor-pointer ${
+                      className={`py-2.5 sm:py-3 px-2 sm:px-4 rounded-full font-semibold text-sm sm:text-base transition-all cursor-pointer ${
                         isActive
                           ? "bg-primary text-on-primary shadow-md"
                           : "bg-surface-container text-on-surface hover:bg-primary-fixed"
@@ -162,13 +162,13 @@ export function QuickDonateBox({
               </div>
               <Link
                 href={`/donate?amount=${activeTier.amount}`}
-                className="w-full py-4 px-8 rounded-full bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container hover:text-on-primary-container transition-all shadow-lg text-center inline-flex items-center justify-center gap-space-sm"
+                className="w-full py-3.5 sm:py-4 px-5 sm:px-8 rounded-full bg-primary text-on-primary font-semibold text-sm sm:text-base hover:bg-primary-container hover:text-on-primary-container transition-all shadow-lg text-center inline-flex items-center justify-center gap-space-sm"
               >
                 <span>
                   Donate ₹{activeTier.amount.toLocaleString("en-IN")} via
                   Razorpay / UPI
                 </span>
-                <span className="material-symbols-outlined text-[20px]">
+                <span className="material-symbols-outlined text-[20px] shrink-0">
                   arrow_forward
                 </span>
               </Link>

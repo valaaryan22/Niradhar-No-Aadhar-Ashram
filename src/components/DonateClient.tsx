@@ -702,8 +702,8 @@ export function DonateClient({
           <div className="lg:col-span-5 flex flex-col gap-space-lg lg:sticky lg:top-28">
             <div className="bg-surface-container-lowest rounded-lg overflow-hidden shadow-xl">
               <div className="h-1.5 w-full bg-secondary-container" />
-              <div className="p-6 lg:p-8 flex flex-col gap-space-lg">
-                <div className="flex items-center justify-between gap-space-sm">
+              <div className="p-5 sm:p-6 lg:p-8 flex flex-col gap-space-lg">
+                <div className="flex flex-wrap items-center justify-between gap-space-sm">
                   <div className="flex items-center gap-space-sm">
                     <span
                       className="material-symbols-outlined text-primary text-[24px]"

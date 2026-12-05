@@ -48,10 +48,10 @@ export default async function HomePage() {
   return (
     <>
       <Navbar settings={settings} />
-      <main className="w-full pt-20 bg-surface flex-1">
+      <main className="w-full pt-16 sm:pt-20 bg-surface flex-1">
         <div className="flex flex-col w-full">
           {/* 1. Full-Width Hero Section */}
-          <section className="relative w-full -mt-20 min-h-[680px] flex items-end pb-16 pt-36 overflow-hidden">
+          <section className="relative w-full -mt-16 sm:-mt-20 min-h-[620px] sm:min-h-[680px] flex items-end pb-12 sm:pb-16 pt-28 sm:pt-36 overflow-hidden">
             <div
               className="absolute inset-0 bg-cover bg-center scale-105 transition-transform duration-1000"
               style={{ backgroundImage: `url('${home.heroImageUrl}')` }}
@@ -153,18 +153,18 @@ export default async function HomePage() {
           </section>
 
           {/* 2. About Our Ashram */}
-          <section className="w-full py-24 bg-surface">
-            <div className="max-w-7xl mx-auto px-6 lg:px-12">
+          <section className="w-full py-16 sm:py-24 bg-surface">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
                 <div className="lg:col-span-6 relative">
                   <div className="rounded-xl overflow-hidden shadow-xl bg-surface-container">
                     <img
                       alt={home.aboutTitle}
-                      className="w-full h-[460px] object-cover"
+                      className="w-full h-[320px] sm:h-[460px] object-cover"
                       src={home.aboutImageUrl}
                     />
                   </div>
-                  <div className="relative -mt-12 mx-6 lg:mx-8 rounded-lg bg-primary-container text-on-primary-container p-6 shadow-xl">
+                  <div className="relative -mt-10 sm:-mt-12 mx-3 sm:mx-6 lg:mx-8 rounded-lg bg-primary-container text-on-primary-container p-4 sm:p-6 shadow-xl">
                     <div className="flex items-start gap-space-md">
                       <span className="material-symbols-outlined text-[28px] shrink-0 mt-1">
                         format_quote

@@ -26,10 +26,10 @@ export default async function AboutPage() {
   return (
     <>
       <Navbar settings={settings} />
-      <main className="w-full pt-20 bg-surface flex-1">
+      <main className="w-full pt-16 sm:pt-20 bg-surface flex-1">
         <div className="flex flex-col w-full">
           {/* 1. Hero Header */}
-          <section className="relative w-full -mt-20 pt-36 pb-24 bg-surface-container-low overflow-hidden">
+          <section className="relative w-full -mt-16 sm:-mt-20 pt-28 sm:pt-36 pb-16 sm:pb-24 bg-surface-container-low overflow-hidden">
             <div className="absolute top-0 right-0 w-96 h-96 bg-primary-fixed/40 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none" />
             <div className="absolute bottom-0 left-0 w-80 h-80 bg-secondary-fixed/40 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4 pointer-events-none" />
             <div className="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
@@ -66,7 +66,7 @@ export default async function AboutPage() {
                       {about.heroSecondaryCta}
                     </Link>
                   </div>
-                  <div className="grid grid-cols-3 gap-space-md pt-6 max-w-lg">
+                  <div className="grid grid-cols-3 gap-2 sm:gap-space-md pt-4 sm:pt-6 max-w-lg">
                     {about.heroStats.map((stat, i) => (
                       <div key={`${stat.label}-${i}`} className="flex flex-col">
                         <span className="font-headline-md text-headline-md text-primary">
@@ -81,13 +81,13 @@ export default async function AboutPage() {
                 </div>
 
                 <div className="lg:col-span-5 relative">
-                  <div className="relative rounded-xl overflow-hidden shadow-xl bg-surface-container-lowest p-3">
+                  <div className="relative rounded-xl overflow-hidden shadow-xl bg-surface-container-lowest p-2 sm:p-3">
                     <img
                       alt={about.heroTitle}
-                      className="w-full h-[440px] object-cover rounded-lg"
+                      className="w-full h-[320px] sm:h-[440px] object-cover rounded-lg"
                       src={about.heroImageUrl}
                     />
-                    <div className="absolute bottom-6 left-6 right-6 bg-surface/90 backdrop-blur-md p-4 rounded-lg shadow-md flex items-center justify-between gap-space-sm">
+                    <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 bg-surface/90 backdrop-blur-md p-3 sm:p-4 rounded-lg shadow-md flex items-center justify-between gap-space-sm">
                       <div className="flex flex-col min-w-0">
                         <span className="font-label-sm text-label-sm text-secondary uppercase">
                           {about.heroCardLabel}
@@ -157,9 +157,9 @@ export default async function AboutPage() {
                     m.highlight ? (
                       <div
                         key={`${m.title}-${idx}`}
-                        className="p-8 rounded-xl bg-primary-container text-on-primary shadow-md flex gap-space-lg items-start"
+                        className="p-5 sm:p-8 rounded-xl bg-primary-container text-on-primary shadow-md flex flex-col sm:flex-row gap-4 sm:gap-space-lg items-start"
                       >
-                        <div className="w-16 h-16 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shrink-0">
+                        <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shrink-0">
                           <span className="font-label-md text-label-md uppercase font-bold">
                             {m.year}
                           </span>
@@ -179,10 +179,10 @@ export default async function AboutPage() {
                     ) : (
                       <div
                         key={`${m.title}-${idx}`}
-                        className="p-8 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex gap-space-lg items-start"
+                        className="p-5 sm:p-8 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row gap-4 sm:gap-space-lg items-start"
                       >
                         <div
-                          className={`w-16 h-16 rounded-full flex items-center justify-center shrink-0 ${pillColor(
+                          className={`w-14 h-14 sm:w-16 sm:h-16 rounded-full flex items-center justify-center shrink-0 ${pillColor(
                             m.colorVariant
                           )}`}
                         >
@@ -407,9 +407,9 @@ export default async function AboutPage() {
           </section>
 
           {/* 7. Support Our Mission CTA Banner */}
-          <section className="w-full py-20 bg-surface-container-low">
-            <div className="max-w-7xl mx-auto px-6 lg:px-12">
-              <div className="p-10 lg:p-16 rounded-xl bg-primary-container text-on-primary shadow-xl flex flex-col lg:flex-row items-center justify-between gap-space-xl relative overflow-hidden">
+          <section className="w-full py-16 sm:py-20 bg-surface-container-low">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+              <div className="p-6 sm:p-10 lg:p-16 rounded-xl bg-primary-container text-on-primary shadow-xl flex flex-col lg:flex-row items-center justify-between gap-space-xl relative overflow-hidden">
                 <div className="absolute right-0 top-0 w-72 h-72 bg-secondary-container/20 rounded-full blur-3xl translate-x-1/3 -translate-y-1/3 pointer-events-none" />
                 <div className="flex flex-col gap-space-md max-w-2xl relative z-10">
                   <span className="font-label-sm text-label-sm text-on-primary-container uppercase tracking-widest">

@@ -78,6 +78,7 @@
     background-color: #f9f9ff;
     color: #111c2d;
     overscroll-behavior: none;
+    overflow-x: clip;
   }
 }
 
@@ -118,11 +119,25 @@
   font-weight: 700;
 }
 
+@media (max-width: 640px) {
+  .font-headline-md {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
 .font-headline-sm {
   font-family: var(--font-merriweather), Georgia, serif;
   font-size: 20px;
   line-height: 28px;
   font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .font-headline-sm {
+    font-size: 17px;
+    line-height: 24px;
+  }
 }
 
 .font-body-lg {
