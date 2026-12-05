@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html lang="gu"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-fixed-dim": "#ffb59e", "primary-fixed": "#ffdbd0", "surface-tint": "#9b4427", "on-tertiary-fixed-variant": "#00513a", "tertiary-fixed": "#97f5cc", "primary-container": "#7c2d12", "inverse-on-surface": "#ecf1ff", "on-tertiary-container": "#69c6a0", "on-tertiary": "#ffffff", "surface-container-low": "#f0f3ff", "surface-container-lowest": "#ffffff", "tertiary-container": "#005139", "on-error": "#ffffff", "secondary-container": "#fe932c", "surface-container-highest": "#d8e3fb", "on-surface": "#111c2d", "error": "#ba1a1a", "surface": "#f9f9ff", "outline": "#89726c", "secondary-fixed-dim": "#ffb77d", "surface-container": "#e7eeff", "on-secondary-fixed": "#2f1500", "surface-variant": "#d8e3fb", "inverse-primary": "#ffb59e", "error-container": "#ffdad6", "outline-variant": "#dcc1b9", "surface-container-high": "#dee8ff", "inverse-surface": "#263143", "on-primary-container": "#ff9b7b", "on-secondary-container": "#663500", "tertiary-fixed-dim": "#7bd8b1", "on-primary": "#ffffff", "secondary-fixed": "#ffdcc3", "on-primary-fixed-variant": "#7c2d12", "on-background": "#111c2d", "secondary": "#904d00", "on-surface-variant": "#55423d", "surface-dim": "#cfdaf2", "on-tertiary-fixed": "#002115", "on-secondary": "#ffffff", "background": "#f9f9ff", "primary": "#5e1700", "on-error-container": "#93000a", "tertiary": "#003827", "on-secondary-fixed-variant": "#6e3900", "surface-bright": "#f9f9ff", "on-primary-fixed": "#3a0b00" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-sm": "0.5rem", "space-lg": "1.5rem", "margin-sm": "1rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "space-md": "1rem", "gutter-sm": "1rem", "margin-lg": "3rem", "gutter-lg": "2rem", "gutter": "1.5rem", "margin": "1.5rem" }, fontFamily: { "headline-md": ["Merriweather"], "headline-lg": ["Merriweather"], "display-hero": ["Merriweather"], "label-md": ["Outfit"], "body-sm": ["Outfit"], "display-hero-mobile": ["Merriweather"], "headline-lg-mobile": ["Merriweather"], "body-lg": ["Outfit"], "body-md": ["Outfit"], "label-lg": ["Outfit"], "label-sm": ["Outfit"], "headline-sm": ["Merriweather"] }, fontSize: { "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "headline-lg": ["36px", { "lineHeight": "46px", "fontWeight": "700" }], "display-hero": ["48px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.04em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-hero-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "700" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }] } } } }</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_4px_20px_-2px_rgba(124,45,18,0.06)]"><div class="h-20 px-margin-sm flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><button aria-label="Menu" class="w-11 h-11 flex items-center justify-center rounded-full text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[26px]">menu</span></button><div class="flex items-center gap-2 min-w-0"><img alt="Niradhar No Aadhar Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrA6faV1MfsYMTGfSNIwRk7cDWPlNuRirZ0puhz1rP70aEq7g_RIJSUz37HqFECy2OFU-3YCbP1LYkCvxR9UNEISQ48hvq6EW2cbuONWeJSy_bEyw0FuztruJWhSqEUgsWQyiVayfCa5SEj90romQ94KmxifdD-jJlZf7yClYM9-BJtPxppemFCFEwP88e-B95NFh0cmelNC3RPKo3ghgF3HUgxGpNcugg_e-SYiUWkt"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary truncate leading-tight">About</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">નિરાધારનો આધાર • સેવા પરમો ધર્મ</span></div></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><a aria-label="WhatsApp Support" class="w-11 h-11 flex items-center justify-center rounded-full bg-tertiary text-on-tertiary hover:opacity-90 shadow-sm transition-transform active:scale-95" href="https://wa.me/919876543210" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">chat</span></a><a class="h-11 px-space-md flex items-center gap-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-[0_4px_16px_rgba(124,45,18,0.25)] hover:bg-primary transition-all active:scale-95" data-path="donate" href="#"><span class="material-symbols-outlined text-[18px] text-primary-fixed">favorite</span><span>દાન કરો</span></a><div class="pl-1"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-sm ring-2 ring-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGNimuAMQE8RaQylS2OiVCSoRFk3LD7l2uasHbAOw0CyL6SUD1A45CSabJUNabzxhIE5BE3C7nZHfV3eLLuvfx45V-ybb-TsmHJpUDehlpTXXkDbZ1opc5GRDrJvt8ogHg_uNHGHGZVSCqJuCBSNguHiqdN8YTyP3jM8HY_4Y3JwUxGrvyiyl_wEFHGt16mN_69uaCB-Y0dgsuU1V5H6UHxzILHinRkqY81Vb3WOc"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-32 bg-surface"><div class="flex flex-col w-full">
+<!-- Editorial Mission Banner (No duplicate brand header) -->
+<section class="relative px-margin-sm pt-space-md pb-space-lg">
+<div class="bg-surface-container-high rounded-lg p-space-lg shadow-sm relative overflow-hidden">
+<div class="absolute -right-12 -top-12 w-40 h-40 bg-secondary-fixed/30 rounded-full blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-1.5 self-start px-space-sm py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+<span>નિષ્કામ માનવ સેવા પંથ</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">
+          Compassion in Action: Our Journey of Seva
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Founded on the belief that every destitute soul in Gujarat deserves dignity, medical care, and a loving home.
+        </p>
+</div>
+</div>
+</section>
+<!-- Narrative Section: Emotional Roots & Genesis -->
+<section class="px-margin-sm py-space-sm">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-6 bg-primary-container rounded-full"></span>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">અમારી કથા • How We Began</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">
+          From Solitary Roadsides to a Sanctuary of Love
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Late one winter night at a quiet railway station in Mehsana, our founders encountered an elderly, disoriented grandfather shivering on damp concrete—frail, hungry, and forgotten by society. The absence of immediate emergency medical care and mental health shelter for street destitutes struck deeply.
+        </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          From that tender moment arose a quiet sacred vow: no human soul within our reach shall suffer or perish alone without family, warm nourishment, and profound human honor. Thus, <strong class="text-primary font-semibold">‘Niradhar No Aadhar’</strong> (A Support for the Supportless) was born.
+        </p>
+</div>
+<!-- Impact Milestone Documentary Image Placeholder -->
+<div class="relative rounded-DEFAULT overflow-hidden shadow-sm my-space-xs">
+<img class="w-full h-48 object-cover" data-alt="An intimate documentary photo of Indian caregivers softly serving warm nutritious khichdi to grateful elderly residents in a sunlit ashram courtyard in rural Gujarat. Soft earthenware pottery, warm linen garments, tranquil morning light, natural candid expressions of relief, deep terracotta accents and peaceful ambiance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCliHXA0BeUDXA3graQva9tT5Fb9dgKw5saRzW5ya1moNZVW3AMqXY9Qd1an_nid_0IdC1SPEgtcM2NS-G4oOKH_lP8lx9UCou53qRVY8QP51Ytu64ufrtZ2AN1yze-vvPSdVnAA9i6FMKkWngTYpkl8fblHqK-HZJppKAQ1PPbRDwXtlvwRS2BgAE_w5I9eNgR8bGuwH5cElLU7L6f-cAheagwu61DIf3p1FwbmA"/>
+<div class="absolute bottom-0 inset-x-0 bg-primary/80 backdrop-blur-sm px-space-md py-space-xs text-on-primary font-label-sm text-label-sm flex items-center justify-between">
+<span>સતત અન્નક્ષેત્ર અને આશ્રય સેવા</span>
+<span class="font-semibold">કટોસણ રોડ, ગુજરાત</span>
+</div>
+</div>
+<!-- Chronological Milestones Timeline -->
+<div class="flex flex-col gap-space-sm mt-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-widest">Our Seva Journey</span>
+<!-- 2012 -->
+<div class="bg-surface-container-low rounded-DEFAULT p-space-md flex gap-space-sm items-start">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center flex-shrink-0 text-primary font-headline-sm text-headline-sm">
+            ૧૨
+          </div>
+<div class="flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">2012</span>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/40 px-2 py-0.5 rounded-full">The Humble Spark</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Started in a rented room nursing 5 abandoned, sick individuals with home-cooked meals and basic medicines.
+            </p>
+</div>
+</div>
+<!-- 2016 -->
+<div class="bg-surface-container-low rounded-DEFAULT p-space-md flex gap-space-sm items-start">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center flex-shrink-0 text-primary font-headline-sm text-headline-sm">
+            ૧૬
+          </div>
+<div class="flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">2016</span>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/40 px-2 py-0.5 rounded-full">Dedicated Shelter</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Constructed our first permanent ashram cottage at Katosan Road, establishing regular medical wards and psychiatric care.
+            </p>
+</div>
+</div>
+<!-- 2020 -->
+<div class="bg-surface-container-low rounded-DEFAULT p-space-md flex gap-space-sm items-start">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center flex-shrink-0 text-primary font-headline-sm text-headline-sm">
+            ૨૦
+          </div>
+<div class="flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">2020</span>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/40 px-2 py-0.5 rounded-full">Pandemic Relief</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Launched 24/7 food supply corridors and a dedicated rescue emergency vehicle for stranded migrants and senior citizens.
+            </p>
+</div>
+</div>
+<!-- Present -->
+<div class="bg-surface-container-low rounded-DEFAULT p-space-md flex gap-space-sm items-start">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center flex-shrink-0 font-headline-sm text-headline-sm">
+            ૨૪
+          </div>
+<div class="flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">Present Day</span>
+<span class="font-label-sm text-label-sm text-on-tertiary bg-tertiary px-2 py-0.5 rounded-full">Statewide Network</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Over 280+ permanent shelter residents, 1,200+ individuals rescued and safely reunited with separated families across India.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Vision Statement Dual Cards -->
+<section class="px-margin-sm py-space-sm flex flex-col gap-space-sm">
+<div class="bg-primary-container text-on-primary rounded-lg p-space-lg shadow-md relative overflow-hidden">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<div class="w-10 h-10 rounded-full bg-on-primary/10 flex items-center justify-center text-primary-fixed">
+<span class="material-symbols-outlined text-[22px]">flag</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-widest font-bold">અમારું લક્ષ્ય • Our Mission</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-space-xs">Unconditional Rescue &amp; Lifelong Care</h3>
+<p class="font-body-md text-body-md text-primary-fixed leading-relaxed">
+        To rescue, nurse back to health, and provide lifelong shelter, emotional rehabilitation, and family reunification to every abandoned, mentally challenged, or destitute human being.
+      </p>
+</div>
+<div class="bg-surface-container-high rounded-lg p-space-lg shadow-sm">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">visibility</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">અમારી દ્રષ્ટિ • Our Vision</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Dignity Without Abandonment</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        An India where no elderly mother, father, or vulnerable person is left abandoned on streets in hunger and isolation, ensuring every individual passes their silver years surrounded by respect, warmth, and kinship.
+      </p>
+</div>
+</section>
+<!-- Core Values: Gujarati Ethos Grid -->
+<section class="px-margin-sm py-space-md">
+<div class="flex flex-col gap-space-xs mb-space-md">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-6 bg-secondary rounded-full"></span>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">આપણા મૂલ્યો • Core Pillars</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary">The Ethical Bedrock of Our Ashram</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Guided by time-honored Gujarati principles of Seva Bhavna and universal empathy.</p>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- 1. Manavta -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[26px]">groups</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Humanity</h4>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">(માનવતા - Manavta)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Universal compassion for every soul regardless of religion, caste, gender, or social background. We see the divine in all.
+          </p>
+</div>
+</div>
+<!-- 2. Daya & Prem -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[26px]">favorite</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Compassion</h4>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">(દયા અને પ્રેમ)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Deep restorative healing achieved through gentle patience, tender medical rehabilitation, and maternal affection.
+          </p>
+</div>
+</div>
+<!-- 3. Samanta -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[26px]">balance</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Equality</h4>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">(સમાનતા)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Equal dignity, fresh hygienic clothing, spotless bedding, and identically wholesome warm meals for every sheltered resident.
+          </p>
+</div>
+</div>
+<!-- 4. Aadar -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[26px]">elderly</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Respect</h4>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">(આદર અને ગરિમા)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Restoring self-worth and autonomy to senior citizens who were previously silenced, abused, or stripped of their voice.
+          </p>
+</div>
+</div>
+<!-- 5. Nishkam Seva -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[26px]">self_improvement</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Selfless Service</h4>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">(નિષ્કામ સેવા)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            One hundred percent volunteer-powered fidelity, untainted transparency, and pure devotion without expectation of personal reward.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Founder & Ashram Care Team Section -->
+<section class="px-margin-sm py-space-sm">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider font-semibold">સેવાભાવી સંચાલકો • Leadership &amp; Care Team</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Heads, Hands &amp; Hearts Behind the Sanctuary</h2>
+</div>
+<!-- Lead Caregiver Portrait Card with Mandated Image -->
+<div class="bg-surface-container-low rounded-DEFAULT p-space-md flex flex-col sm:flex-row gap-space-md items-center">
+<div class="relative flex-shrink-0">
+<img alt="Portrait photo of a compassionate Indian elder volunteer caregiver woman in a gentle khadi cotton saree with warm smile, hands folded in Namaste greeting, warm natural sunlight, NGO humanitarian setting in Gujarat, heartwarming, emotional, authentic" class="w-28 h-28 rounded-full object-cover shadow-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGNimuAMQE8RaQylS2OiVCSoRFk3LD7l2uasHbAOw0CyL6SUD1A45CSabJUNabzxhIE5BE3C7nZHfV3eLLuvfx45V-ybb-TsmHJpUDehlpTXXkDbZ1opc5GRDrJvt8ogHg_uNHGHGZVSCqJuCBSNguHiqdN8YTyP3jM8HY_4Y3JwUxGrvyiyl_wEFHGt16mN_69uaCB-Y0dgsuU1V5H6UHxzILHinRkqY81Vb3WOc"/>
+<span class="absolute bottom-0 right-0 w-8 h-8 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shadow">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</span>
+</div>
+<div class="flex flex-col text-center sm:text-left">
+<div class="inline-flex items-center justify-center sm:justify-start gap-1 font-label-sm text-label-sm text-tertiary font-bold">
+<span>મુખ્ય સેવાભાવી અમ્મા (Lead Caregiver)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-0.5">યશોદાબેન પારેખ</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 italic">
+            “Every wounded grandfather who steps through these gates is my own father. When their tears shift into a calm smile, that is our highest reward.”
+          </p>
+<span class="font-label-sm text-label-sm text-secondary mt-1 font-semibold">12+ Years Dedicated Seva</span>
+</div>
+</div>
+<!-- Caregiver & Doctor Roles Grid -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="bg-surface-container p-space-sm rounded-DEFAULT flex flex-col">
+<span class="material-symbols-outlined text-primary text-[24px]">medical_services</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold mt-1">ડૉ. ભરત પટેલ</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">માનદ તબીબ (Visiting MD)</span>
+<span class="font-body-sm text-body-sm text-secondary mt-1">Daily geriatric triage</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-DEFAULT flex flex-col">
+<span class="material-symbols-outlined text-primary text-[24px]">psychology</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold mt-1">પૂજા જોશી</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">માનસિક કાઉન્સેલર</span>
+<span class="font-body-sm text-body-sm text-secondary mt-1">Trauma &amp; memory care</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-DEFAULT flex flex-col">
+<span class="material-symbols-outlined text-primary text-[24px]">ambulance</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold mt-1">જયેશ રાવલ</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">રેસ્ક્યુ હેડ (Rescue Lead)</span>
+<span class="font-body-sm text-body-sm text-secondary mt-1">24/7 Field ambulance</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-DEFAULT flex flex-col">
+<span class="material-symbols-outlined text-primary text-[24px]">diversity_1</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold mt-1">૮૫+ સ્વયંસેવકો</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Volunteers Network</span>
+<span class="font-body-sm text-body-sm text-secondary mt-1">Kitchen &amp; nursing aid</span>
+</div>
+</div>
+<!-- Trust Note -->
+<div class="bg-secondary-fixed/30 rounded-DEFAULT p-space-sm flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px] flex-shrink-0">handshake</span>
+<span class="font-label-md text-label-md text-on-secondary-fixed">
+          Managed with devotion by dedicated Gujarati sevabhavi trustees and transparent citizen volunteers.
+        </span>
+</div>
+</div>
+</section>
+<!-- Legal & Tax Transparency (Audit-Grade Confidence) -->
+<section class="px-margin-sm py-space-sm">
+<div class="bg-surface-container-high rounded-lg p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-6 bg-tertiary rounded-full"></span>
+<span class="font-label-md text-label-md text-tertiary uppercase tracking-wider font-bold">વિશ્વાસ અને પારદર્શિતા • Legal Governance</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Certified Integrity &amp; Accountability</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+          Every single rupee donated to Niradhar No Aadhar is tracked, audited, and deployed solely toward medicine, clothing, food, and patient shelter.
+        </p>
+</div>
+<!-- Credential Micro-Cards Grid -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">verified_user</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">80G &amp; 12A Certified</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">50% Indian IT Tax Exemption</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">policy</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">NITI Aayog Darpan</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">GJ/2016/0104829</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">domain_verification</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">CSR-1 Compliant</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Eligible for Corporate CSR</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">receipt_long</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Audited Statements</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">FY 2023-24 Open to All</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Engaging Call To Action (Warm Saffron / Terracotta) -->
+<section class="px-margin-sm pt-space-sm pb-space-md">
+<div class="bg-gradient-to-br from-primary-container to-primary text-on-primary rounded-lg p-space-lg shadow-md flex flex-col items-center text-center gap-space-md">
+<div class="w-14 h-14 rounded-full bg-primary-fixed/20 flex items-center justify-center text-primary-fixed">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="flex flex-col gap-1 max-w-sm">
+<h2 class="font-headline-md text-headline-md text-white">Be a Pillar of Support</h2>
+<p class="font-body-md text-body-md text-primary-fixed leading-relaxed">
+          તમારો નાનો સહયોગ કોઈ નિરાધાર વૃદ્ધ માટે આજીવન સહારો અને નવી જિંદગી બની શકે છે.
+        </p>
+</div>
+<div class="w-full flex flex-col gap-space-sm sm:flex-row justify-center pt-space-xs">
+<a class="w-full sm:w-auto h-12 px-space-lg rounded-full bg-secondary-container text-on-secondary-container font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-md hover:brightness-105 active:scale-95 transition-all" data-path="donate" href="#">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+<span>Support Our Ashram</span>
+</a>
+<a class="w-full sm:w-auto h-12 px-space-lg rounded-full bg-surface-container-lowest text-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-sm hover:bg-surface-container active:scale-95 transition-all" href="https://wa.me/919876543210?text=I%20want%20to%20volunteer%20with%20Niradhar%20No%20Aadhar" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+<span>Volunteer With Us</span>
+</a>
+</div>
+</div>
+</section>
+</div><footer class="mt-space-xl bg-surface-container px-margin-sm py-space-xl rounded-t-lg shadow-[0_-4px_24px_rgba(124,45,18,0.04)]"><div class="flex flex-col gap-space-md"><div class="flex flex-wrap items-center justify-between gap-space-sm"><div class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-full bg-tertiary-container/10 text-tertiary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px]">verified</span><span>80G કરમુક્તિ માન્યતા પ્રાપ્ત (Tax Exempted)</span></div><a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary hover:underline" href="https://instagram.com/niradharnoaadhar" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">share</span><span>@niradharnoaadhar</span></a></div><div class="flex items-start gap-space-sm text-on-surface-variant font-body-sm text-body-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0 mt-0.5">location_on</span><span>નિરાધાર નો આધાર આશ્રમ ટ્રસ્ટ, કટોસણ રોડ, જી. મહેસાણા, ગુજરાત - ૩૮૨૧૩૦</span></div><div class="p-space-sm rounded-DEFAULT bg-surface-container-lowest shadow-[0_2px_12px_rgba(124,45,18,0.06)] flex items-center justify-between"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-error text-[24px]">video_search</span><div class="flex flex-col"><span class="font-label-sm text-label-sm text-error uppercase tracking-wider">ઈમરજન્સી સેવા &amp; રેસ્ક્યુ હેલ્પલાઇન</span><span class="font-headline-sm text-headline-sm text-on-surface">+૯૧ ૯૮૭૬૫ ૪૩૨૧૦</span></div></div><a aria-label="Call Helpline" class="w-11 h-11 rounded-full bg-error text-on-error flex items-center justify-center shadow-md active:scale-95" href="tel:+919876543210"><span class="material-symbols-outlined text-[20px]">call</span></a></div></div></footer></main><aside class="fixed right-margin-sm bottom-28 z-40"><a aria-label="Quick Connect via WhatsApp" class="flex items-center gap-2 pl-3 pr-4 h-12 rounded-full bg-tertiary text-on-tertiary shadow-[0_8px_24px_rgba(0,56,39,0.25)] hover:scale-105 active:scale-95 transition-all" href="https://wa.me/919876543210?text=Jay%20Shree%20Krishna%2C%20Niradhar%20No%20Aadhar%20Ashram" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[22px]">support_agent</span><span class="font-label-md text-label-md font-semibold">સહાય સેલ</span></a></aside><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_-4px_20px_rgba(124,45,18,0.08)]" data-active-classes="text-primary-container font-semibold"><div class="flex justify-around items-center h-20 px-space-xs"><a class="flex flex-col items-center justify-center w-14 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all active:scale-95" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">roofing</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center w-14 h-14 rounded-full transition-all active:scale-95 text-primary-container font-semibold" data-path="about" href="#"><span class="material-symbols-outlined text-[24px]">handshake</span><span class="font-label-sm text-label-sm mt-0.5">About Us</span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all active:scale-95" data-path="programs" href="#"><span class="material-symbols-outlined text-[24px]">volunteer_activism</span><span class="font-label-sm text-label-sm mt-0.5">Programs</span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all active:scale-95" data-path="gallery" href="#"><span class="material-symbols-outlined text-[24px]">photo_library</span><span class="font-label-sm text-label-sm mt-0.5">Gallery</span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all active:scale-95 relative" data-path="donate" href="#"><span class="absolute -top-1 w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span><span class="material-symbols-outlined text-[24px] text-primary">favorite</span><span class="font-label-sm text-label-sm mt-0.5">Donate</span></a></div></nav></body></html>
